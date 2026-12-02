@@ -1,0 +1,11 @@
+{
+  "product_name": "混纺针织T恤",
+  "hs_code": "6109.10",
+  "fob": 100,
+  "currency": "USD",
+  "materials": [
+    {"id": "M1", "name": "同品目小额美国料件", "hs_code": "6109.90", "origin_country": "US", "value": 8},
+    {"id": "M2", "name": "大额美国针织面料", "hs_code": "5402.62", "origin_country": "US", "value": 80}
+  ],
+  "processes": ["CUT", "SEW"]
+}

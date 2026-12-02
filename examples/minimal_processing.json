@@ -1,0 +1,10 @@
+{
+  "product_name": "分装进口茶叶",
+  "hs_code": "0902.30",
+  "fob": 100,
+  "currency": "USD",
+  "materials": [
+    {"id": "M1", "name": "印度散装茶叶", "hs_code": "0902.10", "origin_country": "IN", "value": 60}
+  ],
+  "processes": ["PACK", "LABEL", "SPLIT"]
+}
